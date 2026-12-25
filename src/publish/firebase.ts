@@ -5,12 +5,12 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-const EXPECTED_PROJECT = process.env.FIRESTORE_PROJECT_ID ?? "return-state-team";
+const EXPECTED_PROJECT = process.env.FIRESTORE_PROJECT_ID ?? "returnstateapp";
 
 function credsPath(): string | null {
   const candidates = [
     process.env.FIRESTORE_CREDENTIALS,
-    path.join(homedir(), "secrets", "return-state-team-firebase-adminsdk.json"),
+    path.join(homedir(), "secrets", "returnstateapp-ironflow-lab.json"),
   ];
   const seen = new Set<string>();
   for (const raw of candidates) {
@@ -31,7 +31,7 @@ export function getFirestore(): FirebaseFirestore.Firestore {
     if (!file) {
       throw new Error(
         "FIRESTORE_CREDENTIALS must be a path to a service account JSON file " +
-          "(same as ironflowlive). Example: ~/secrets/return-state-team-firebase-adminsdk.json",
+          "(same as ironflowlive). Example: ~/secrets/returnstateapp-ironflow-lab.json",
       );
     }
     admin.initializeApp({

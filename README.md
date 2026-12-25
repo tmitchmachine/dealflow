@@ -50,8 +50,8 @@ Requires a **file path** to a Firebase Admin service account JSON (same as
 ironflowlive — not inline JSON):
 
 ```bash
-export FIRESTORE_CREDENTIALS=~/secrets/return-state-team-firebase-adminsdk.json
-export FIRESTORE_PROJECT_ID=return-state-team
+export FIRESTORE_CREDENTIALS=~/secrets/returnstateapp-ironflow-lab.json
+export FIRESTORE_PROJECT_ID=returnstateapp
 npm run publish:deals
 ```
 
